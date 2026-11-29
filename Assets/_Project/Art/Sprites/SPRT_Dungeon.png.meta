@@ -939,7 +939,7 @@ TextureImporter:
       edges: []
       weights: []
     - serializedVersion: 2
-      name: tilemap_19
+      name: SPRT_Spawner_Wall_Inactive
       rect:
         serializedVersion: 2
         x: 119
@@ -961,7 +961,7 @@ TextureImporter:
       edges: []
       weights: []
     - serializedVersion: 2
-      name: tilemap_20
+      name: SPRT_Spawner_Wall_Active
       rect:
         serializedVersion: 2
         x: 136
@@ -1203,7 +1203,7 @@ TextureImporter:
       edges: []
       weights: []
     - serializedVersion: 2
-      name: tilemap_31
+      name: SPRT_Spawner_Floor_Inactive
       rect:
         serializedVersion: 2
         x: 119
@@ -1225,7 +1225,7 @@ TextureImporter:
       edges: []
       weights: []
     - serializedVersion: 2
-      name: tilemap_32
+      name: SPRT_Spawner_Floor_Active
       rect:
         serializedVersion: 2
         x: 136
@@ -2325,7 +2325,7 @@ TextureImporter:
       edges: []
       weights: []
     - serializedVersion: 2
-      name: tilemap_82
+      name: SPRT_Barrel
       rect:
         serializedVersion: 2
         x: 170
@@ -3440,6 +3440,7 @@ TextureImporter:
       - key: SpriteEditor.SliceSettings
         value: '{"sliceOnImport":false,"gridCellCount":{"x":1.0,"y":1.0},"gridSpriteSize":{"x":16.0,"y":16.0},"gridSpriteOffset":{"x":0.0,"y":0.0},"gridSpritePadding":{"x":1.0,"y":1.0},"pivot":{"x":0.5,"y":0.5},"pivotPixels":{"x":0.0,"y":0.0},"autoSlicingMethod":0,"spriteAlignment":0,"pivotUnitMode":0,"slicingType":1,"keepEmptyRects":false,"isAlternate":false}'
     nameFileIdTable:
+      SPRT_Barrel: 666134904684700971
       SPRT_Cyclops: 8913244904277133699
       SPRT_Exit: 3400160013776356846
       SPRT_Floor_Center_0: 5997434355426740714
@@ -3451,6 +3452,10 @@ TextureImporter:
       SPRT_Hag: -8592424096107761443
       SPRT_Mage: 5424348670514132440
       SPRT_Slime: -5664050802494629814
+      SPRT_Spawner_Floor_Active: -4326689981271417894
+      SPRT_Spawner_Floor_Inactive: 361865038524173698
+      SPRT_Spawner_Wall_Active: -3639016157858113680
+      SPRT_Spawner_Wall_Inactive: 7179352014698049699
       SPRT_Wall_Bottom: 1873917168148291061
       SPRT_Wall_Center_0: 8490642196906846815
       SPRT_Wall_Center_1: 1761957491966546689
@@ -3501,16 +3506,12 @@ TextureImporter:
       tilemap_15: -4080137071908401649
       tilemap_17: -3772098893637499282
       tilemap_18: -6813189574185817458
-      tilemap_19: 7179352014698049699
-      tilemap_20: -3639016157858113680
       tilemap_21: 5645451735475491846
       tilemap_22: 1432774421400288080
       tilemap_23: 4865326696082551069
       tilemap_27: -4683339530408089196
       tilemap_3: 4035501790466999928
       tilemap_30: -298017716872398204
-      tilemap_31: 361865038524173698
-      tilemap_32: -4326689981271417894
       tilemap_33: -8003906554491563137
       tilemap_34: 1522158807346708707
       tilemap_35: 1618129922804063390
@@ -3555,7 +3556,6 @@ TextureImporter:
       tilemap_8: 778136270091268006
       tilemap_80: -185618232069188130
       tilemap_81: -6457282284672588498
-      tilemap_82: 666134904684700971
       tilemap_83: -3131756468849351659
       tilemap_85: 2229891254195283420
       tilemap_86: 8571027462325331655

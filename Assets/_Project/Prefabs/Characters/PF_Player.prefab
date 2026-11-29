@@ -12,7 +12,8 @@ GameObject:
   - component: {fileID: 566455989431114757}
   - component: {fileID: 781207375172068261}
   - component: {fileID: 9179401444340645600}
-  - component: {fileID: 7384910532286552105}
+  - component: {fileID: 327011894518486599}
+  - component: {fileID: 9000000000000000101}
   m_Layer: 0
   m_Name: PF_Player
   m_TagString: Player
@@ -122,7 +123,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::TopDownController
   m_EntityData: {fileID: 11400000, guid: 0882df7637f6c8e41b70a0dfa97ba254, type: 2}
---- !u!114 &7384910532286552105
+--- !u!114 &327011894518486599
 MonoBehaviour:
   m_ObjectHideFlags: 0
   m_CorrespondingSourceObject: {fileID: 0}
@@ -131,10 +132,28 @@ MonoBehaviour:
   m_GameObject: {fileID: 4754306837372242521}
   m_Enabled: 1
   m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 8eefcbb76da64f31867b7002ac05d010, type: 3}
+  m_Script: {fileID: 11500000, guid: 2f0d20d7b8bde314d9c332c67a8a6fd2, type: 3}
   m_Name:
-  m_EditorClassIdentifier: Assembly-CSharp::PlayerCombat
+  m_EditorClassIdentifier: Assembly-CSharp::MeleeCombat
   m_EntityData: {fileID: 11400000, guid: 0882df7637f6c8e41b70a0dfa97ba254, type: 2}
+  m_AutoAttack: 0
+  m_HitboxWidth: 0.75
+--- !u!114 &9000000000000000101
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 4754306837372242521}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: aa8cf0ba3b6d43f1a3f68e9ae8633f69, type: 3}
+  m_Name:
+  m_EditorClassIdentifier: Assembly-CSharp::EntityHealthBar
+  m_LocalOffset: {x: 0, y: 0.75, z: 0}
+  m_Size: {x: 1, y: 0.1}
+  m_BackgroundColor: {r: 0, g: 0, b: 0, a: 0.8}
+  m_FillColor: {r: 0.2, g: 0.85, b: 0.25, a: 1}
 --- !u!1 &7440906835928969808
 GameObject:
   m_ObjectHideFlags: 0

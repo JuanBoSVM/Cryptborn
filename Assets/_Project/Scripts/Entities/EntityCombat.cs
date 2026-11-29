@@ -1,3 +1,4 @@
+using System;
 using System.Collections;
 using UnityEngine;
 
@@ -10,6 +11,12 @@ public class EntityCombat : MonoBehaviour
     private bool m_CanAttack = true;
     private Coroutine m_AttackCooldownCoroutine;
 
+    public event Action<float, float> HealthChanged;
+
+    public float CurrentHealth => m_CurrentHealth;
+
+    public float MaxHealth => m_EntityData == null ? 0f : Mathf.Max(1f, m_EntityData.m_MaxHealth);
+
     protected virtual void Start()
     {
         if (m_EntityData == null)
@@ -19,7 +26,8 @@ public class EntityCombat : MonoBehaviour
             return;
         }
 
-        m_CurrentHealth = Mathf.Max(1f, m_EntityData.m_MaxHealth);
+        m_CurrentHealth = MaxHealth;
+        HealthChanged?.Invoke(m_CurrentHealth, MaxHealth);
     }
 
     public virtual void Attack(EntityCombat target)
@@ -40,6 +48,7 @@ public class EntityCombat : MonoBehaviour
         if (IsDefeated() || damage <= 0f) { return; }
 
         m_CurrentHealth = Mathf.Max(0f, m_CurrentHealth - damage);
+        HealthChanged?.Invoke(m_CurrentHealth, MaxHealth);
         if (m_CurrentHealth <= 0f) { gameObject.SetActive(false); }
     }
 

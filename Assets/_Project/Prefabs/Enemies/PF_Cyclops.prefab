@@ -140,7 +140,8 @@ GameObject:
   - component: {fileID: 3067070824867352218}
   - component: {fileID: 6558406446911730137}
   - component: {fileID: 5265539566541453808}
-  - component: {fileID: 907158285961361173}
+  - component: {fileID: 6676117655056746605}
+  - component: {fileID: 9000000000000000102}
   m_Layer: 6
   m_Name: PF_Cyclops
   m_TagString: Untagged
@@ -253,7 +254,7 @@ MonoBehaviour:
   m_Mode: 0
   m_UpdatePathInterval: 0.16
   m_State: 0
---- !u!114 &907158285961361173
+--- !u!114 &6676117655056746605
 MonoBehaviour:
   m_ObjectHideFlags: 0
   m_CorrespondingSourceObject: {fileID: 0}
@@ -262,7 +263,25 @@ MonoBehaviour:
   m_GameObject: {fileID: 7831649752214776456}
   m_Enabled: 1
   m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 219f700850fc4372a520b70680f97381, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: Assembly-CSharp::EnemyCombat
+  m_Script: {fileID: 11500000, guid: 2f0d20d7b8bde314d9c332c67a8a6fd2, type: 3}
+  m_Name:
+  m_EditorClassIdentifier: Assembly-CSharp::MeleeCombat
   m_EntityData: {fileID: 11400000, guid: 880dee6756bb87641afe4cff1d908bee, type: 2}
+  m_AutoAttack: 1
+  m_HitboxWidth: 0.75
+--- !u!114 &9000000000000000102
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 7831649752214776456}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: aa8cf0ba3b6d43f1a3f68e9ae8633f69, type: 3}
+  m_Name:
+  m_EditorClassIdentifier: Assembly-CSharp::EntityHealthBar
+  m_LocalOffset: {x: 0, y: 0.75, z: 0}
+  m_Size: {x: 1, y: 0.1}
+  m_BackgroundColor: {r: 0, g: 0, b: 0, a: 0.8}
+  m_FillColor: {r: 0.2, g: 0.85, b: 0.25, a: 1}

@@ -66,6 +66,10 @@ public class EntityData : ScriptableObject
     [Tooltip("The maximum damage this entity can take before being defeated.")]
     public float m_MaxHealth = 10f;
 
+    [SerializeField, Min(1)]
+    [Tooltip("The reward for defeating this entity.")]
+    public float m_Reward = 1f;
+
     public AudioClip GetRandomWalkingSFX()
     {
         return GetRandomSFX(m_Walking_SFX);
