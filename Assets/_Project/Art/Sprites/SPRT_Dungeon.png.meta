@@ -2655,7 +2655,7 @@ TextureImporter:
       edges: []
       weights: []
     - serializedVersion: 2
-      name: tilemap_97
+      name: SPRT_Warrior
       rect:
         serializedVersion: 2
         x: 17
@@ -2853,7 +2853,7 @@ TextureImporter:
       edges: []
       weights: []
     - serializedVersion: 2
-      name: tilemap_106
+      name: SPRT_Weapon_Warrior
       rect:
         serializedVersion: 2
         x: 170
@@ -2875,7 +2875,7 @@ TextureImporter:
       edges: []
       weights: []
     - serializedVersion: 2
-      name: tilemap_107
+      name: SPRT_Weapon_Enemy
       rect:
         serializedVersion: 2
         x: 187
@@ -3381,7 +3381,7 @@ TextureImporter:
       edges: []
       weights: []
     - serializedVersion: 2
-      name: tilemap_130
+      name: SPRT_Weapon_Mage
       rect:
         serializedVersion: 2
         x: 170
@@ -3471,14 +3471,16 @@ TextureImporter:
       SPRT_Wall_Outer_Side: 2537453318863259956
       SPRT_Wall_Side: -2455287069041890485
       SPRT_Wall_Top: -1825608592083352178
+      SPRT_Warrior: -1542962388774721918
+      SPRT_Weapon_Enemy: -3642419863204866038
+      SPRT_Weapon_Mage: 1384980229138260065
+      SPRT_Weapon_Warrior: 6295474923448991246
       tilemap_10: -8435285650344880516
       tilemap_101: -4146658962222183008
       tilemap_102: -1553117273407126458
       tilemap_103: -4716602535706096335
       tilemap_104: -2402063034215647507
       tilemap_105: 1731697443031409149
-      tilemap_106: 6295474923448991246
-      tilemap_107: -3642419863204866038
       tilemap_11: 2376107565742220442
       tilemap_110: 7620405453212275206
       tilemap_111: 2702405904602438015
@@ -3500,7 +3502,6 @@ TextureImporter:
       tilemap_127: 600394920879930047
       tilemap_128: 4755815191387708186
       tilemap_129: 4062854969985130524
-      tilemap_130: 1384980229138260065
       tilemap_131: 2460989229157433167
       tilemap_14: -702408572997326234
       tilemap_15: -4080137071908401649
@@ -3569,7 +3570,6 @@ TextureImporter:
       tilemap_94: -5619116058742842555
       tilemap_95: 6149306957867261499
       tilemap_96: -2419274715696069116
-      tilemap_97: -1542962388774721918
       tilemap_98: -3846989261494495056
       tilemap_99: -7673242495530757358
   mipmapLimitGroupName: 
