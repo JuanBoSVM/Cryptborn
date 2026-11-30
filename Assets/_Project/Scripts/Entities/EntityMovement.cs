@@ -10,7 +10,19 @@ public class EntityMovement : MonoBehaviour
 
     protected Vector2 m_TargetDirection;
 
-    protected float MaxSpeed { get { return m_EntityData.maxSpeed; } }
+    protected float MaxSpeed
+    {
+        get
+        {
+            if (m_EntityData == null) { return 0f; }
+
+            float originalSpeed = Mathf.Max(0f, m_EntityData.maxSpeed);
+            float modifiedSpeed = CompareTag("Player")
+                ? originalSpeed + GameManager.PlayerSpeedBonus
+                : originalSpeed * GameManager.EnemyStrengthMultiplier;
+            return Mathf.Min(modifiedSpeed, originalSpeed * 2f);
+        }
+    }
 
     protected float Acceleration { get { return m_EntityData.acceleration; } }
 

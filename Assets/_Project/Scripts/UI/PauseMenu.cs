@@ -5,12 +5,14 @@ public class PauseMenu : Menu
 {
     private Button m_ContinueButton;
     private Button m_SettingsButton;
+    private Button m_ReturnToHubButton;
     private Button m_QuitButton;
 
     private void GetComponents()
     {
         m_ContinueButton = GetButtonByName("Continue");
         m_SettingsButton = GetButtonByName("Settings");
+        m_ReturnToHubButton = GetButtonByName("ReturnToHub");
         m_QuitButton = GetButtonByName("Quit");
     }
 
@@ -30,6 +32,12 @@ public class PauseMenu : Menu
             allComponentsValid = false;
         }
 
+        if (m_ReturnToHubButton == null)
+        {
+            Debug.LogError("Return to Hub button is missing in the PauseMenu.", this);
+            allComponentsValid = false;
+        }
+
         if (m_QuitButton == null)
         {
             Debug.LogError("Quit button is missing in the PauseMenu.", this);
@@ -43,6 +51,7 @@ public class PauseMenu : Menu
     {
         m_ContinueButton.clicked += OnContinueButtonClicked;
         m_SettingsButton.clicked += OnSettingsButtonClicked;
+        m_ReturnToHubButton.clicked += OnReturnToHubButtonClicked;
         m_QuitButton.clicked += OnQuitButtonClicked;
     }
 
@@ -50,6 +59,7 @@ public class PauseMenu : Menu
     {
         m_ContinueButton.clicked -= OnContinueButtonClicked;
         m_SettingsButton.clicked -= OnSettingsButtonClicked;
+        m_ReturnToHubButton.clicked -= OnReturnToHubButtonClicked;
         m_QuitButton.clicked -= OnQuitButtonClicked;
     }
 
@@ -61,6 +71,12 @@ public class PauseMenu : Menu
     private void OnSettingsButtonClicked()
     {
         MenuManager.Instance.ShowMenu<SettingsMenu>();
+    }
+
+    private void OnReturnToHubButtonClicked()
+    {
+        MenuManager.Instance.ResumeGame();
+        GameManager.ReturnToHub();
     }
 
     private void OnQuitButtonClicked()

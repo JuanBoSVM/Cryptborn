@@ -38,7 +38,7 @@ public class EnemyCombat : EntityCombat
             if (m_AIMovement.IsAttacking())
             {
                 Attack(m_PlayerCombat);
-                float rate = m_EntityData.m_AttackRate;
+                float rate = GetAttackRate();
                 yield return new WaitForSeconds(rate > 0f ? 1f / rate : 1f);
             }
             else

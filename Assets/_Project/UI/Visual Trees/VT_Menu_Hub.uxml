@@ -1,18 +1,18 @@
 <ui:UXML xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:ui="UnityEngine.UIElements" xmlns:uie="UnityEditor.UIElements" noNamespaceSchemaLocation="../../../../UIElementsSchema/UIElements.xsd" editor-extension-mode="False">
-	<ui:Style src="project://database/Assets/_Project/UI/Styles/USS_Menu.uss?fileID=7433441132597879392&amp;guid=0ef0e218ed7bf9e448f5202d412219df&amp;type=3#USS_Menu" />
-	<ui:Style src="project://database/Assets/_Project/UI/Styles/USS_Menu_Hub.uss" />
-	<ui:VisualElement name="Body" class="container">
-		<ui:Label text="The Last Bastion" name="Title" />
-		<ui:Label text="Prepare your roster before the next descent." class="hub-subtitle" />
-		<ui:VisualElement name="Main" class="container" style="flex-grow: 1;">
-			<ui:Button text="Begin New Run" name="NewRun" />
-			<ui:Button text="Recruit Characters - Coming Soon" name="Summon" />
-			<ui:Button text="Back to Title" name="Back" />
-		</ui:VisualElement>
-		<ui:Label text="Choose your next step." name="Status" class="hub-status" />
-		<ui:VisualElement name="Selectors">
-			<ui:Image name="Left" source="project://database/Assets/_Project/Art/Textures/UI/Dividers/TEX_Divider_Fade_00.png?fileID=2800000&amp;guid=d8f2816538c346f4e845bb68ff6ba1c7&amp;type=3#TEX_Divider_Fade_00" />
-			<ui:Image name="Right" source="project://database/Assets/_Project/Art/Textures/UI/Dividers/TEX_Divider_Fade_00.png?fileID=2800000&amp;guid=d8f2816538c346f4e845bb68ff6ba1c7&amp;type=3#TEX_Divider_Fade_00" style="scale: -1 1;" />
-		</ui:VisualElement>
-	</ui:VisualElement>
+    <Style src="project://database/Assets/_Project/UI/Styles/USS_Menu.uss?fileID=7433441132597879392&amp;guid=0ef0e218ed7bf9e448f5202d412219df&amp;type=3#USS_Menu"/>
+    <Style src="project://database/Assets/_Project/UI/Styles/USS_Menu_Hub.uss?fileID=7433441132597879392&amp;guid=0ff1607478fee404b9212953ff534779&amp;type=3#USS_Menu_Hub"/>
+    <ui:VisualElement name="Body" class="container">
+        <ui:Label text="The Last Bastion" name="Title"/>
+        <ui:Label text="Prepare before the next descent." class="hub-subtitle"/>
+        <ui:VisualElement name="Main" class="container" style="flex-grow: 1;">
+            <ui:Button text="Begin New Run" name="NewRun"/>
+            <ui:Button text="Summon a Stat Upgrade - 10 Gems" name="Summon"/>
+            <ui:Button text="Back to Title" name="Back"/>
+        </ui:VisualElement>
+        <ui:Label text="Pull cost: 10 gems&#10;Levels completed: 0&#10;Enemy tier: 0&#10;Next increase in: 5 level(s)" name="Status" class="hub-status"/>
+        <ui:VisualElement name="Selectors">
+            <ui:Image name="Left" source="project://database/Assets/_Project/Art/Textures/UI/Dividers/TEX_Divider_Fade_00.png?fileID=2800000&amp;guid=d8f2816538c346f4e845bb68ff6ba1c7&amp;type=3#TEX_Divider_Fade_00"/>
+            <ui:Image name="Right" source="project://database/Assets/_Project/Art/Textures/UI/Dividers/TEX_Divider_Fade_00.png?fileID=2800000&amp;guid=d8f2816538c346f4e845bb68ff6ba1c7&amp;type=3#TEX_Divider_Fade_00" style="scale: -1 1;"/>
+        </ui:VisualElement>
+    </ui:VisualElement>
 </ui:UXML>

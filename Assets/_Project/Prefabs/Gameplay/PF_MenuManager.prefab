@@ -60,7 +60,7 @@ PrefabInstance:
     m_Modifications:
     - target: {fileID: 814886976778401235, guid: 1842df43ccf0e4f4e84c3a150d253d55, type: 3}
       propertyPath: m_Name
-      value: PF_BarrelCounter
+      value: PF_GemCounter
       objectReference: {fileID: 0}
     - target: {fileID: 4967215892495461870, guid: 1842df43ccf0e4f4e84c3a150d253d55, type: 3}
       propertyPath: m_LocalPosition.x

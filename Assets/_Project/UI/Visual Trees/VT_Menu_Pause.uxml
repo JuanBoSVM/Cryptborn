@@ -5,6 +5,7 @@
         <ui:VisualElement name="Main" class="container" style="flex-grow: 1;">
             <ui:Button text="Continue" name="Continue" />
             <ui:Button text="Settings" name="Settings" />
+            <ui:Button text="Return to Hub" name="ReturnToHub" />
             <ui:Button text="Quit" name="Quit" />
         </ui:VisualElement>
         <ui:VisualElement name="Selectors">

@@ -1,0 +1,13 @@
+<ui:UXML xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:ui="UnityEngine.UIElements" xmlns:uie="UnityEditor.UIElements" editor-extension-mode="False">
+    <ui:Style src="project://database/Assets/_Project/UI/Styles/USS_GemCounter.uss?fileID=7433441132597879392&amp;guid=f50320b2a724e2a408f82685909097c3&amp;type=3#USS_GemCounter" />
+    <ui:VisualElement name="Counter" class="gem-counter">
+        <ui:Label name="GemCount" text="Gems: 0" class="gem-counter-label" />
+    </ui:VisualElement>
+    <ui:VisualElement name="StatsPanel" class="player-stats">
+        <ui:Label text="Current Stats" class="player-stats-title" />
+        <ui:Label name="AttackStat" text="Attack: 0" class="player-stats-label" />
+        <ui:Label name="HealthStat" text="Max Health: 0" class="player-stats-label" />
+        <ui:Label name="SpeedStat" text="Move Speed: 0" class="player-stats-label" />
+        <ui:Label name="AttackRateStat" text="Attack Rate: 0/s" class="player-stats-label" />
+    </ui:VisualElement>
+</ui:UXML>

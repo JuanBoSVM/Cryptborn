@@ -138,6 +138,10 @@ MonoBehaviour:
   m_EntityData: {fileID: 11400000, guid: 0882df7637f6c8e41b70a0dfa97ba254, type: 2}
   m_AutoAttack: 0
   m_HitboxWidth: 0.75
+  m_WeaponSprite: {fileID: 1384980229138260065, guid: fb22f948da44e5d41a925ed2a0adada5, type: 3}
+  m_AttackAnimationDuration: 0.2
+  m_WeaponSwingRadius: 0.45
+  m_WeaponSwingAngle: 120
 --- !u!114 &9000000000000000101
 MonoBehaviour:
   m_ObjectHideFlags: 0

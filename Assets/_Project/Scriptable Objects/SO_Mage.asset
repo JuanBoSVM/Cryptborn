@@ -33,6 +33,7 @@ MonoBehaviour:
   acceleration: 40
   deceleration: 80
   m_AttackRangeRadius: 1
-  m_AttackDamage: 1
+  m_AttackDamage: 4
   m_AttackRate: 1
   m_MaxHealth: 10
+  m_Reward: 1

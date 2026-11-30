@@ -1,6 +1,0 @@
-<ui:UXML xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:ui="UnityEngine.UIElements" xmlns:uie="UnityEditor.UIElements" editor-extension-mode="False">
-    <ui:Style src="project://database/Assets/_Project/UI/Styles/USS_BarrelCounter.uss?fileID=7433441132597879392&amp;guid=f50320b2a724e2a408f82685909097c3&amp;type=3#USS_BarrelCounter" />
-    <ui:VisualElement name="Counter" class="barrel-counter">
-        <ui:Label name="BarrelCount" text="Barrels: 0" class="barrel-counter-label" />
-    </ui:VisualElement>
-</ui:UXML>

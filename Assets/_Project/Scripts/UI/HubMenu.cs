@@ -69,7 +69,20 @@ public class HubMenu : Menu
 
     private void OnSummonButtonClicked()
     {
-        m_StatusLabel.text = "Character summons are coming soon.";
+        if (GameManager.TrySummon(out string reward))
+        {
+            UpdateStatus($"Summon: {reward}");
+            return;
+        }
+
+        UpdateStatus(reward);
+    }
+
+    private void UpdateStatus(string message = null)
+    {
+        if (m_StatusLabel == null) { return; }
+
+        m_StatusLabel.text = message ?? $"Pull cost: {GameManager.SummonCost} gems\nLevels completed: {GameManager.CompletedLevels}\nEnemy tier: {GameManager.EnemyTier}\nNext increase in: {GameManager.LevelsUntilNextEnemyTier} level(s)";
     }
 
     private void OnBackButtonClicked()
@@ -88,7 +101,11 @@ public class HubMenu : Menu
     {
         base.OnEnable();
         GetComponents();
-        if (ValidateComponents()) { LinkButtonEvents(); }
+        if (ValidateComponents())
+        {
+            LinkButtonEvents();
+            UpdateStatus();
+        }
     }
 
     protected override void OnDisable()
